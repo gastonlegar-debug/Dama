@@ -1,0 +1,42 @@
+DAMA HEARTHONE - PAQUETE DE AUDIO (version 1, sintetizada)
+
+Formato: .mp3 (carpetas sfx/ y musica/).
+Origen: generado por sintesis para este proyecto. No usa muestras de terceros, asi que no hay licencias externas que revisar.
+Aviso: son una primera version funcional. Conviene escucharlos y sustituir los que no convenzan (Freesound, Kenney, OpenGameArt) manteniendo el mismo nombre.
+
+MUSICA (bucles continuos, sin corte al repetir)
+  musica/musica_menu          menu principal (29 s)
+  musica/musica_reino         partida en el Reino de los Cuentos (24 s)
+  musica/musica_inframundo    partida en el Inframundo (32 s)
+
+EVENTO -> ARCHIVO (sfx/)
+  Seleccionar ficha / habilidad      ui_seleccion
+  Cancelar                           ui_cancelar
+  Pulsar boton                       ui_boton
+  Abrir/cerrar pausa o menu          ui_pagina
+  Movimiento ilegal                  ui_error
+  Mover (Reino)                      mover_madera
+  Mover (Inframundo)                 mover_piedra
+  Captura                            captura_cristal
+  Captura encadenada, salto 1 a 5    captura_cadena_1 ... captura_cadena_5 (cada salto mas agudo)
+  Perder una ficha                   ficha_perdida
+  Llegar a la ultima fila            ultima_fila
+  Coronar Rey                        coronacion (version corta: rey)
+  Delegar poder                      delegar
+  Aparece habilidad                  habilidad_disponible
+  Token de Resurreccion              token_resurreccion
+  Fin de turno                       fin_turno
+  Paralisis                          paralisis
+  Ilusion                            ilusion
+  Resurreccion                       resurreccion
+  Regresion                          regresion
+  Guardian (golpe)                   guardian_romper
+  Cazador                            cazador
+  Espiritu (retorno)                 espiritu
+  Belcebu (activacion)               belcebu
+  Casilla en llamas                  fuego_casilla (una vez por casilla)
+  Invocacion                         invocacion
+  Petrificacion                      petrificacion
+  Sacrificio                         sacrificio
+  Transicion al Inframundo (7,6 s)   transicion_inframundo
+  Victoria / Derrota / Tablas        victoria / derrota / tablas
