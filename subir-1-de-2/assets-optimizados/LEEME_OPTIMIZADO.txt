@@ -1,0 +1,7 @@
+PAQUETE OPTIMIZADO (WebP). Es la version que usa el juego.
+manifest.json  lista de recursos y archivos disponibles.
+slices.json    datos de 9-slice (insets, CSS, Godot, Unity).
+tablero.json   medidas del tablero compuesto (tablero_completo).
+particulas/    sprites PNG de particulas (aditiva las luminosas; normal el humo, petalos y ceniza).
+Tamanos: de cada sprite se entrega solo el tamano mayor (_192 fichas, iconos, avatares y piezas; _64 contadores; _96 hitos; _144 botones redondos; _240 retratos; _384 emblemas y efectos). Reducirlo al tamano de pantalla; no ampliarlo nunca.
+Paneles, botones anchos, barras, cintas, marcos, tableros, fondos, pantallas y texturas van en tamano nativo.

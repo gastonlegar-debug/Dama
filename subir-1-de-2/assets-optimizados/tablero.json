@@ -1,0 +1,50 @@
+{
+ "reino": {
+  "lienzo": 1024,
+  "hueco": {
+   "x": 138,
+   "y": 139,
+   "lado": 746
+  },
+  "casilla": 93.25,
+  "casillas_con_grieta_[fila,columna]": [],
+  "nota": "La casilla [0,0] (arriba a la izquierda) es clara; las oscuras son las jugables ((fila+columna) impar)."
+ },
+ "inframundo": {
+  "lienzo": 1024,
+  "hueco": {
+   "x": 135,
+   "y": 135,
+   "lado": 754
+  },
+  "casilla": 94.25,
+  "casillas_con_grieta_[fila,columna]": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    5
+   ],
+   [
+    2,
+    7
+   ],
+   [
+    5,
+    0
+   ],
+   [
+    5,
+    2
+   ],
+   [
+    6,
+    7
+   ]
+  ],
+  "nota": "La casilla [0,0] (arriba a la izquierda) es clara; las oscuras son las jugables ((fila+columna) impar)."
+ },
+ "instrucciones": "tablero_completo ya incluye casillas y marco: dibujar encima solo marcas y fichas. Posicion de la casilla (fila f, columna c) = hueco.x + c*casilla, hueco.y + f*casilla, medidas sobre el lienzo de 1024 px (escalar proporcionalmente al tamano en pantalla)."
+}

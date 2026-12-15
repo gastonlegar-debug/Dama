@@ -1,0 +1,6 @@
+Icono y pantalla de inicio para Android.
+Copiar estos cinco archivos a una carpeta "assets/" en la raiz del proyecto y ejecutar:  npx capacitor-assets generate --android
+icon-only.png        1024x1024  icono completo
+icon-foreground.png  1024x1024  primer plano transparente del icono adaptable (el emblema ocupa el 56 %, dentro de la zona segura)
+icon-background.png  1024x1024  fondo del icono adaptable
+splash.png / splash-dark.png  2732x2732  pantalla de inicio (emblema centrado sobre fondo verde oscuro)

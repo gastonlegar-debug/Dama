@@ -1,0 +1,413 @@
+{
+ "instrucciones": "Los insets estan en pixeles del archivo ORIGINAL (nativo, sin reducir). Usar el .webp de tamano nativo de optimizado/. El borde dibujado en pantalla = inset x escala_recomendada. Las esquinas no se estiran; los bordes y el centro si. La cinta solo se estira en horizontal (insets arriba/abajo = 0).",
+ "piezas": {
+  "reino_panel_jugador": {
+   "archivo": "reino/ui/reino_panel_jugador",
+   "tamano_original": [
+    1473,
+    604
+   ],
+   "insets": {
+    "izquierda": 95,
+    "arriba": 95,
+    "derecha": 95,
+    "abajo": 95
+   },
+   "escala_recomendada": 0.3,
+   "grosor_en_pantalla_px": {
+    "izquierda": 28,
+    "arriba": 28,
+    "derecha": 28,
+    "abajo": 28
+   },
+   "css": "border-image: url('reino/ui/reino_panel_jugador.webp') 95 95 95 95 fill / 28px 28px 28px 28px / 0 stretch;",
+   "godot_NinePatchRect_patch_margin": {
+    "left": 95,
+    "top": 95,
+    "right": 95,
+    "bottom": 95
+   },
+   "unity_sprite_border_LBRT": [
+    95,
+    95,
+    95,
+    95
+   ],
+   "nota": "Panel del jugador y ventanas (pausa, elección en la última fila)."
+  },
+  "reino_boton_ancho_normal": {
+   "archivo": "reino/ui/reino_boton_ancho_normal",
+   "tamano_original": [
+    426,
+    309
+   ],
+   "insets": {
+    "izquierda": 80,
+    "arriba": 80,
+    "derecha": 80,
+    "abajo": 80
+   },
+   "escala_recomendada": 0.35,
+   "grosor_en_pantalla_px": {
+    "izquierda": 28,
+    "arriba": 28,
+    "derecha": 28,
+    "abajo": 28
+   },
+   "css": "border-image: url('reino/ui/reino_boton_ancho_normal.webp') 80 80 80 80 fill / 28px 28px 28px 28px / 0 stretch;",
+   "godot_NinePatchRect_patch_margin": {
+    "left": 80,
+    "top": 80,
+    "right": 80,
+    "bottom": 80
+   },
+   "unity_sprite_border_LBRT": [
+    80,
+    80,
+    80,
+    80
+   ],
+   "nota": "Botones anchos. Usar los 3 estados con los mismos insets."
+  },
+  "reino_boton_ancho_pulsado": {
+   "archivo": "reino/ui/reino_boton_ancho_pulsado",
+   "tamano_original": [
+    426,
+    309
+   ],
+   "insets": {
+    "izquierda": 80,
+    "arriba": 80,
+    "derecha": 80,
+    "abajo": 80
+   },
+   "escala_recomendada": 0.35,
+   "grosor_en_pantalla_px": {
+    "izquierda": 28,
+    "arriba": 28,
+    "derecha": 28,
+    "abajo": 28
+   },
+   "css": "border-image: url('reino/ui/reino_boton_ancho_pulsado.webp') 80 80 80 80 fill / 28px 28px 28px 28px / 0 stretch;",
+   "godot_NinePatchRect_patch_margin": {
+    "left": 80,
+    "top": 80,
+    "right": 80,
+    "bottom": 80
+   },
+   "unity_sprite_border_LBRT": [
+    80,
+    80,
+    80,
+    80
+   ],
+   "nota": "Botones anchos. Usar los 3 estados con los mismos insets."
+  },
+  "reino_boton_ancho_deshabilitado": {
+   "archivo": "reino/ui/reino_boton_ancho_deshabilitado",
+   "tamano_original": [
+    426,
+    309
+   ],
+   "insets": {
+    "izquierda": 80,
+    "arriba": 80,
+    "derecha": 80,
+    "abajo": 80
+   },
+   "escala_recomendada": 0.35,
+   "grosor_en_pantalla_px": {
+    "izquierda": 28,
+    "arriba": 28,
+    "derecha": 28,
+    "abajo": 28
+   },
+   "css": "border-image: url('reino/ui/reino_boton_ancho_deshabilitado.webp') 80 80 80 80 fill / 28px 28px 28px 28px / 0 stretch;",
+   "godot_NinePatchRect_patch_margin": {
+    "left": 80,
+    "top": 80,
+    "right": 80,
+    "bottom": 80
+   },
+   "unity_sprite_border_LBRT": [
+    80,
+    80,
+    80,
+    80
+   ],
+   "nota": "Botones anchos. Usar los 3 estados con los mismos insets."
+  },
+  "reino_barra_habilidades": {
+   "archivo": "reino/ui/reino_barra_habilidades",
+   "tamano_original": [
+    1070,
+    172
+   ],
+   "insets": {
+    "izquierda": 95,
+    "arriba": 70,
+    "derecha": 95,
+    "abajo": 70
+   },
+   "escala_recomendada": 0.4,
+   "grosor_en_pantalla_px": {
+    "izquierda": 38,
+    "arriba": 28,
+    "derecha": 38,
+    "abajo": 28
+   },
+   "css": "border-image: url('reino/ui/reino_barra_habilidades.webp') 70 95 70 95 fill / 28px 38px 28px 38px / 0 stretch;",
+   "godot_NinePatchRect_patch_margin": {
+    "left": 95,
+    "top": 70,
+    "right": 95,
+    "bottom": 70
+   },
+   "unity_sprite_border_LBRT": [
+    95,
+    70,
+    95,
+    70
+   ],
+   "nota": "Barra de habilidades; estirar solo en horizontal normalmente."
+  },
+  "reino_cinta_aviso": {
+   "archivo": "reino/ui/reino_cinta_aviso",
+   "tamano_original": [
+    480,
+    116
+   ],
+   "insets": {
+    "izquierda": 95,
+    "arriba": 0,
+    "derecha": 95,
+    "abajo": 0
+   },
+   "escala_recomendada": 0.35,
+   "grosor_en_pantalla_px": {
+    "izquierda": 33,
+    "arriba": 0,
+    "derecha": 33,
+    "abajo": 0
+   },
+   "css": "border-image: url('reino/ui/reino_cinta_aviso.webp') 0 95 0 95 fill / 0px 33px 0px 33px / 0 stretch;",
+   "godot_NinePatchRect_patch_margin": {
+    "left": 95,
+    "top": 0,
+    "right": 95,
+    "bottom": 0
+   },
+   "unity_sprite_border_LBRT": [
+    95,
+    0,
+    95,
+    0
+   ],
+   "nota": "Cinta de aviso: solo se estira en horizontal."
+  },
+  "inframundo_panel_jugador": {
+   "archivo": "inframundo/ui/inframundo_panel_jugador",
+   "tamano_original": [
+    1494,
+    625
+   ],
+   "insets": {
+    "izquierda": 100,
+    "arriba": 100,
+    "derecha": 100,
+    "abajo": 100
+   },
+   "escala_recomendada": 0.3,
+   "grosor_en_pantalla_px": {
+    "izquierda": 30,
+    "arriba": 30,
+    "derecha": 30,
+    "abajo": 30
+   },
+   "css": "border-image: url('inframundo/ui/inframundo_panel_jugador.webp') 100 100 100 100 fill / 30px 30px 30px 30px / 0 stretch;",
+   "godot_NinePatchRect_patch_margin": {
+    "left": 100,
+    "top": 100,
+    "right": 100,
+    "bottom": 100
+   },
+   "unity_sprite_border_LBRT": [
+    100,
+    100,
+    100,
+    100
+   ],
+   "nota": "Panel del jugador y ventanas (pausa, elección en la última fila)."
+  },
+  "inframundo_boton_ancho_normal": {
+   "archivo": "inframundo/ui/inframundo_boton_ancho_normal",
+   "tamano_original": [
+    434,
+    319
+   ],
+   "insets": {
+    "izquierda": 80,
+    "arriba": 80,
+    "derecha": 80,
+    "abajo": 80
+   },
+   "escala_recomendada": 0.35,
+   "grosor_en_pantalla_px": {
+    "izquierda": 28,
+    "arriba": 28,
+    "derecha": 28,
+    "abajo": 28
+   },
+   "css": "border-image: url('inframundo/ui/inframundo_boton_ancho_normal.webp') 80 80 80 80 fill / 28px 28px 28px 28px / 0 stretch;",
+   "godot_NinePatchRect_patch_margin": {
+    "left": 80,
+    "top": 80,
+    "right": 80,
+    "bottom": 80
+   },
+   "unity_sprite_border_LBRT": [
+    80,
+    80,
+    80,
+    80
+   ],
+   "nota": "Botones anchos. Usar los 3 estados con los mismos insets."
+  },
+  "inframundo_boton_ancho_pulsado": {
+   "archivo": "inframundo/ui/inframundo_boton_ancho_pulsado",
+   "tamano_original": [
+    435,
+    319
+   ],
+   "insets": {
+    "izquierda": 80,
+    "arriba": 80,
+    "derecha": 80,
+    "abajo": 80
+   },
+   "escala_recomendada": 0.35,
+   "grosor_en_pantalla_px": {
+    "izquierda": 28,
+    "arriba": 28,
+    "derecha": 28,
+    "abajo": 28
+   },
+   "css": "border-image: url('inframundo/ui/inframundo_boton_ancho_pulsado.webp') 80 80 80 80 fill / 28px 28px 28px 28px / 0 stretch;",
+   "godot_NinePatchRect_patch_margin": {
+    "left": 80,
+    "top": 80,
+    "right": 80,
+    "bottom": 80
+   },
+   "unity_sprite_border_LBRT": [
+    80,
+    80,
+    80,
+    80
+   ],
+   "nota": "Botones anchos. Usar los 3 estados con los mismos insets."
+  },
+  "inframundo_boton_ancho_deshabilitado": {
+   "archivo": "inframundo/ui/inframundo_boton_ancho_deshabilitado",
+   "tamano_original": [
+    434,
+    319
+   ],
+   "insets": {
+    "izquierda": 80,
+    "arriba": 80,
+    "derecha": 80,
+    "abajo": 80
+   },
+   "escala_recomendada": 0.35,
+   "grosor_en_pantalla_px": {
+    "izquierda": 28,
+    "arriba": 28,
+    "derecha": 28,
+    "abajo": 28
+   },
+   "css": "border-image: url('inframundo/ui/inframundo_boton_ancho_deshabilitado.webp') 80 80 80 80 fill / 28px 28px 28px 28px / 0 stretch;",
+   "godot_NinePatchRect_patch_margin": {
+    "left": 80,
+    "top": 80,
+    "right": 80,
+    "bottom": 80
+   },
+   "unity_sprite_border_LBRT": [
+    80,
+    80,
+    80,
+    80
+   ],
+   "nota": "Botones anchos. Usar los 3 estados con los mismos insets."
+  },
+  "inframundo_barra_habilidades": {
+   "archivo": "inframundo/ui/inframundo_barra_habilidades",
+   "tamano_original": [
+    1284,
+    249
+   ],
+   "insets": {
+    "izquierda": 90,
+    "arriba": 70,
+    "derecha": 90,
+    "abajo": 70
+   },
+   "escala_recomendada": 0.35,
+   "grosor_en_pantalla_px": {
+    "izquierda": 31,
+    "arriba": 24,
+    "derecha": 31,
+    "abajo": 24
+   },
+   "css": "border-image: url('inframundo/ui/inframundo_barra_habilidades.webp') 70 90 70 90 fill / 24px 31px 24px 31px / 0 stretch;",
+   "godot_NinePatchRect_patch_margin": {
+    "left": 90,
+    "top": 70,
+    "right": 90,
+    "bottom": 70
+   },
+   "unity_sprite_border_LBRT": [
+    90,
+    70,
+    90,
+    70
+   ],
+   "nota": "Barra de habilidades; estirar solo en horizontal normalmente."
+  },
+  "inframundo_cinta_aviso": {
+   "archivo": "inframundo/ui/inframundo_cinta_aviso",
+   "tamano_original": [
+    466,
+    156
+   ],
+   "insets": {
+    "izquierda": 100,
+    "arriba": 0,
+    "derecha": 100,
+    "abajo": 0
+   },
+   "escala_recomendada": 0.35,
+   "grosor_en_pantalla_px": {
+    "izquierda": 35,
+    "arriba": 0,
+    "derecha": 35,
+    "abajo": 0
+   },
+   "css": "border-image: url('inframundo/ui/inframundo_cinta_aviso.webp') 0 100 0 100 fill / 0px 35px 0px 35px / 0 stretch;",
+   "godot_NinePatchRect_patch_margin": {
+    "left": 100,
+    "top": 0,
+    "right": 100,
+    "bottom": 0
+   },
+   "unity_sprite_border_LBRT": [
+    100,
+    0,
+    100,
+    0
+   ],
+   "nota": "Cinta de aviso: solo se estira en horizontal."
+  }
+ }
+}
