@@ -1,0 +1,980 @@
+{
+ "reino/ui/reino_avatar_luz": {
+  "original": [
+   433,
+   433
+  ],
+  "archivos": {
+   "128": "reino/ui/reino_avatar_luz_128.webp",
+   "192": "reino/ui/reino_avatar_luz_192.webp"
+  }
+ },
+ "reino/ui/reino_avatar_sombra": {
+  "original": [
+   432,
+   432
+  ],
+  "archivos": {
+   "128": "reino/ui/reino_avatar_sombra_128.webp",
+   "192": "reino/ui/reino_avatar_sombra_192.webp"
+  }
+ },
+ "reino/ui/reino_barra_habilidades": {
+  "original": [
+   1070,
+   172
+  ],
+  "archivos": {
+   "nativo": "reino/ui/reino_barra_habilidades.webp"
+  }
+ },
+ "reino/ui/reino_boton_ancho_deshabilitado": {
+  "original": [
+   426,
+   309
+  ],
+  "archivos": {
+   "nativo": "reino/ui/reino_boton_ancho_deshabilitado.webp"
+  }
+ },
+ "reino/ui/reino_boton_ancho_normal": {
+  "original": [
+   426,
+   309
+  ],
+  "archivos": {
+   "nativo": "reino/ui/reino_boton_ancho_normal.webp"
+  }
+ },
+ "reino/ui/reino_boton_ancho_pulsado": {
+  "original": [
+   426,
+   309
+  ],
+  "archivos": {
+   "nativo": "reino/ui/reino_boton_ancho_pulsado.webp"
+  }
+ },
+ "reino/ui/reino_boton_cancelar": {
+  "original": [
+   290,
+   290
+  ],
+  "archivos": {
+   "96": "reino/ui/reino_boton_cancelar_96.webp",
+   "144": "reino/ui/reino_boton_cancelar_144.webp"
+  }
+ },
+ "reino/ui/reino_boton_pausa": {
+  "original": [
+   290,
+   290
+  ],
+  "archivos": {
+   "96": "reino/ui/reino_boton_pausa_96.webp",
+   "144": "reino/ui/reino_boton_pausa_144.webp"
+  }
+ },
+ "reino/ui/reino_boton_reiniciar": {
+  "original": [
+   291,
+   291
+  ],
+  "archivos": {
+   "96": "reino/ui/reino_boton_reiniciar_96.webp",
+   "144": "reino/ui/reino_boton_reiniciar_144.webp"
+  }
+ },
+ "reino/ui/reino_boton_sonido": {
+  "original": [
+   290,
+   290
+  ],
+  "archivos": {
+   "96": "reino/ui/reino_boton_sonido_96.webp",
+   "144": "reino/ui/reino_boton_sonido_144.webp"
+  }
+ },
+ "reino/ui/reino_cinta_aviso": {
+  "original": [
+   480,
+   116
+  ],
+  "archivos": {
+   "nativo": "reino/ui/reino_cinta_aviso.webp"
+  }
+ },
+ "reino/ui/reino_contador_hito_lleno": {
+  "original": [
+   290,
+   290
+  ],
+  "archivos": {
+   "48": "reino/ui/reino_contador_hito_lleno_48.webp",
+   "96": "reino/ui/reino_contador_hito_lleno_96.webp"
+  }
+ },
+ "reino/ui/reino_contador_hito_vacio": {
+  "original": [
+   290,
+   290
+  ],
+  "archivos": {
+   "48": "reino/ui/reino_contador_hito_vacio_48.webp",
+   "96": "reino/ui/reino_contador_hito_vacio_96.webp"
+  }
+ },
+ "reino/ui/reino_contador_lleno": {
+  "original": [
+   205,
+   205
+  ],
+  "archivos": {
+   "32": "reino/ui/reino_contador_lleno_32.webp",
+   "64": "reino/ui/reino_contador_lleno_64.webp"
+  }
+ },
+ "reino/ui/reino_contador_vacio": {
+  "original": [
+   205,
+   205
+  ],
+  "archivos": {
+   "32": "reino/ui/reino_contador_vacio_32.webp",
+   "64": "reino/ui/reino_contador_vacio_64.webp"
+  }
+ },
+ "reino/ui/reino_emblema": {
+  "original": [
+   751,
+   751
+  ],
+  "archivos": {
+   "256": "reino/ui/reino_emblema_256.webp",
+   "384": "reino/ui/reino_emblema_384.webp"
+  }
+ },
+ "reino/ui/reino_emblema_ganador_luz": {
+  "original": [
+   601,
+   601
+  ],
+  "archivos": {
+   "256": "reino/ui/reino_emblema_ganador_luz_256.webp",
+   "384": "reino/ui/reino_emblema_ganador_luz_384.webp"
+  }
+ },
+ "reino/ui/reino_emblema_ganador_sombra": {
+  "original": [
+   602,
+   602
+  ],
+  "archivos": {
+   "256": "reino/ui/reino_emblema_ganador_sombra_256.webp",
+   "384": "reino/ui/reino_emblema_ganador_sombra_384.webp"
+  }
+ },
+ "reino/ui/reino_panel_jugador": {
+  "original": [
+   1473,
+   604
+  ],
+  "archivos": {
+   "nativo": "reino/ui/reino_panel_jugador.webp"
+  }
+ },
+ "reino/ui/reino_retrato_luz": {
+  "original": [
+   463,
+   463
+  ],
+  "archivos": {
+   "160": "reino/ui/reino_retrato_luz_160.webp",
+   "240": "reino/ui/reino_retrato_luz_240.webp"
+  }
+ },
+ "reino/ui/reino_retrato_sombra": {
+  "original": [
+   451,
+   451
+  ],
+  "archivos": {
+   "160": "reino/ui/reino_retrato_sombra_160.webp",
+   "240": "reino/ui/reino_retrato_sombra_240.webp"
+  }
+ },
+ "reino/iconos/icono_cazador": {
+  "original": [
+   435,
+   435
+  ],
+  "archivos": {
+   "128": "reino/iconos/icono_cazador_128.webp",
+   "192": "reino/iconos/icono_cazador_192.webp"
+  }
+ },
+ "reino/iconos/icono_espiritu": {
+  "original": [
+   435,
+   435
+  ],
+  "archivos": {
+   "128": "reino/iconos/icono_espiritu_128.webp",
+   "192": "reino/iconos/icono_espiritu_192.webp"
+  }
+ },
+ "reino/iconos/icono_guardian": {
+  "original": [
+   435,
+   435
+  ],
+  "archivos": {
+   "128": "reino/iconos/icono_guardian_128.webp",
+   "192": "reino/iconos/icono_guardian_192.webp"
+  }
+ },
+ "reino/iconos/icono_ilusion": {
+  "original": [
+   435,
+   435
+  ],
+  "archivos": {
+   "128": "reino/iconos/icono_ilusion_128.webp",
+   "192": "reino/iconos/icono_ilusion_192.webp"
+  }
+ },
+ "reino/iconos/icono_paralisis": {
+  "original": [
+   435,
+   435
+  ],
+  "archivos": {
+   "128": "reino/iconos/icono_paralisis_128.webp",
+   "192": "reino/iconos/icono_paralisis_192.webp"
+  }
+ },
+ "reino/iconos/icono_regresion": {
+  "original": [
+   435,
+   435
+  ],
+  "archivos": {
+   "128": "reino/iconos/icono_regresion_128.webp",
+   "192": "reino/iconos/icono_regresion_192.webp"
+  }
+ },
+ "reino/iconos/icono_resurreccion": {
+  "original": [
+   435,
+   435
+  ],
+  "archivos": {
+   "128": "reino/iconos/icono_resurreccion_128.webp",
+   "192": "reino/iconos/icono_resurreccion_192.webp"
+  }
+ },
+ "reino/iconos/icono_rey": {
+  "original": [
+   435,
+   435
+  ],
+  "archivos": {
+   "128": "reino/iconos/icono_rey_128.webp",
+   "192": "reino/iconos/icono_rey_192.webp"
+  }
+ },
+ "reino/tablero/reino_casilla_clara": {
+  "original": [
+   1024,
+   1024
+  ],
+  "archivos": {
+   "nativo": "reino/tablero/reino_casilla_clara.webp"
+  }
+ },
+ "reino/tablero/reino_casilla_oscura": {
+  "original": [
+   1024,
+   1024
+  ],
+  "archivos": {
+   "nativo": "reino/tablero/reino_casilla_oscura.webp"
+  }
+ },
+ "reino/tablero/reino_marco": {
+  "original": [
+   1024,
+   1024
+  ],
+  "archivos": {
+   "nativo": "reino/tablero/reino_marco.webp"
+  }
+ },
+ "reino/tablero/reino_tablero_referencia": {
+  "original": [
+   1024,
+   1024
+  ],
+  "archivos": {
+   "nativo": "reino/tablero/reino_tablero_referencia.webp"
+  }
+ },
+ "reino/fondos/reino_fondo_horizontal": {
+  "original": [
+   1344,
+   756
+  ],
+  "archivos": {
+   "nativo": "reino/fondos/reino_fondo_horizontal.webp"
+  }
+ },
+ "reino/fondos/reino_fondo_vertical": {
+  "original": [
+   756,
+   1344
+  ],
+  "archivos": {
+   "nativo": "reino/fondos/reino_fondo_vertical.webp"
+  }
+ },
+ "reino/pantallas/reino_menu_principal": {
+  "original": [
+   756,
+   1344
+  ],
+  "archivos": {
+   "nativo": "reino/pantallas/reino_menu_principal.webp"
+  }
+ },
+ "reino/pantallas/reino_menu_principal_horizontal": {
+  "original": [
+   1344,
+   756
+  ],
+  "archivos": {
+   "nativo": "reino/pantallas/reino_menu_principal_horizontal.webp"
+  }
+ },
+ "reino/pantallas/reino_victoria": {
+  "original": [
+   756,
+   1344
+  ],
+  "archivos": {
+   "nativo": "reino/pantallas/reino_victoria.webp"
+  }
+ },
+ "reino/fichas/reino_ficha_luz": {
+  "original": [
+   435,
+   435
+  ],
+  "archivos": {
+   "128": "reino/fichas/reino_ficha_luz_128.webp",
+   "192": "reino/fichas/reino_ficha_luz_192.webp"
+  }
+ },
+ "reino/fichas/reino_ficha_sombra": {
+  "original": [
+   434,
+   434
+  ],
+  "archivos": {
+   "128": "reino/fichas/reino_ficha_sombra_128.webp",
+   "192": "reino/fichas/reino_ficha_sombra_192.webp"
+  }
+ },
+ "reino/fichas/reino_rey_luz": {
+  "original": [
+   436,
+   436
+  ],
+  "archivos": {
+   "128": "reino/fichas/reino_rey_luz_128.webp",
+   "192": "reino/fichas/reino_rey_luz_192.webp"
+  }
+ },
+ "reino/fichas/reino_rey_sombra": {
+  "original": [
+   435,
+   435
+  ],
+  "archivos": {
+   "128": "reino/fichas/reino_rey_sombra_128.webp",
+   "192": "reino/fichas/reino_rey_sombra_192.webp"
+  }
+ },
+ "inframundo/ui/inframundo_avatar_luz": {
+  "original": [
+   433,
+   433
+  ],
+  "archivos": {
+   "128": "inframundo/ui/inframundo_avatar_luz_128.webp",
+   "192": "inframundo/ui/inframundo_avatar_luz_192.webp"
+  }
+ },
+ "inframundo/ui/inframundo_avatar_sombra": {
+  "original": [
+   432,
+   432
+  ],
+  "archivos": {
+   "128": "inframundo/ui/inframundo_avatar_sombra_128.webp",
+   "192": "inframundo/ui/inframundo_avatar_sombra_192.webp"
+  }
+ },
+ "inframundo/ui/inframundo_barra_habilidades": {
+  "original": [
+   1284,
+   249
+  ],
+  "archivos": {
+   "nativo": "inframundo/ui/inframundo_barra_habilidades.webp"
+  }
+ },
+ "inframundo/ui/inframundo_boton_ancho_deshabilitado": {
+  "original": [
+   434,
+   319
+  ],
+  "archivos": {
+   "nativo": "inframundo/ui/inframundo_boton_ancho_deshabilitado.webp"
+  }
+ },
+ "inframundo/ui/inframundo_boton_ancho_normal": {
+  "original": [
+   434,
+   319
+  ],
+  "archivos": {
+   "nativo": "inframundo/ui/inframundo_boton_ancho_normal.webp"
+  }
+ },
+ "inframundo/ui/inframundo_boton_ancho_pulsado": {
+  "original": [
+   435,
+   319
+  ],
+  "archivos": {
+   "nativo": "inframundo/ui/inframundo_boton_ancho_pulsado.webp"
+  }
+ },
+ "inframundo/ui/inframundo_boton_cancelar": {
+  "original": [
+   291,
+   291
+  ],
+  "archivos": {
+   "96": "inframundo/ui/inframundo_boton_cancelar_96.webp",
+   "144": "inframundo/ui/inframundo_boton_cancelar_144.webp"
+  }
+ },
+ "inframundo/ui/inframundo_boton_pausa": {
+  "original": [
+   290,
+   290
+  ],
+  "archivos": {
+   "96": "inframundo/ui/inframundo_boton_pausa_96.webp",
+   "144": "inframundo/ui/inframundo_boton_pausa_144.webp"
+  }
+ },
+ "inframundo/ui/inframundo_boton_reiniciar": {
+  "original": [
+   291,
+   291
+  ],
+  "archivos": {
+   "96": "inframundo/ui/inframundo_boton_reiniciar_96.webp",
+   "144": "inframundo/ui/inframundo_boton_reiniciar_144.webp"
+  }
+ },
+ "inframundo/ui/inframundo_boton_sonido": {
+  "original": [
+   291,
+   291
+  ],
+  "archivos": {
+   "96": "inframundo/ui/inframundo_boton_sonido_96.webp",
+   "144": "inframundo/ui/inframundo_boton_sonido_144.webp"
+  }
+ },
+ "inframundo/ui/inframundo_cinta_aviso": {
+  "original": [
+   466,
+   156
+  ],
+  "archivos": {
+   "nativo": "inframundo/ui/inframundo_cinta_aviso.webp"
+  }
+ },
+ "inframundo/ui/inframundo_contador_hito_lleno": {
+  "original": [
+   311,
+   311
+  ],
+  "archivos": {
+   "48": "inframundo/ui/inframundo_contador_hito_lleno_48.webp",
+   "96": "inframundo/ui/inframundo_contador_hito_lleno_96.webp"
+  }
+ },
+ "inframundo/ui/inframundo_contador_hito_vacio": {
+  "original": [
+   308,
+   308
+  ],
+  "archivos": {
+   "48": "inframundo/ui/inframundo_contador_hito_vacio_48.webp",
+   "96": "inframundo/ui/inframundo_contador_hito_vacio_96.webp"
+  }
+ },
+ "inframundo/ui/inframundo_contador_lleno": {
+  "original": [
+   205,
+   205
+  ],
+  "archivos": {
+   "32": "inframundo/ui/inframundo_contador_lleno_32.webp",
+   "64": "inframundo/ui/inframundo_contador_lleno_64.webp"
+  }
+ },
+ "inframundo/ui/inframundo_contador_vacio": {
+  "original": [
+   205,
+   205
+  ],
+  "archivos": {
+   "32": "inframundo/ui/inframundo_contador_vacio_32.webp",
+   "64": "inframundo/ui/inframundo_contador_vacio_64.webp"
+  }
+ },
+ "inframundo/ui/inframundo_emblema": {
+  "original": [
+   952,
+   952
+  ],
+  "archivos": {
+   "256": "inframundo/ui/inframundo_emblema_256.webp",
+   "384": "inframundo/ui/inframundo_emblema_384.webp"
+  }
+ },
+ "inframundo/ui/inframundo_panel_jugador": {
+  "original": [
+   1494,
+   625
+  ],
+  "archivos": {
+   "nativo": "inframundo/ui/inframundo_panel_jugador.webp"
+  }
+ },
+ "inframundo/ui/inframundo_retrato_luz": {
+  "original": [
+   476,
+   476
+  ],
+  "archivos": {
+   "160": "inframundo/ui/inframundo_retrato_luz_160.webp",
+   "240": "inframundo/ui/inframundo_retrato_luz_240.webp"
+  }
+ },
+ "inframundo/ui/inframundo_retrato_sombra": {
+  "original": [
+   470,
+   470
+  ],
+  "archivos": {
+   "160": "inframundo/ui/inframundo_retrato_sombra_160.webp",
+   "240": "inframundo/ui/inframundo_retrato_sombra_240.webp"
+  }
+ },
+ "inframundo/iconos/icono_belcebu": {
+  "original": [
+   435,
+   435
+  ],
+  "archivos": {
+   "128": "inframundo/iconos/icono_belcebu_128.webp",
+   "192": "inframundo/iconos/icono_belcebu_192.webp"
+  }
+ },
+ "inframundo/iconos/icono_cazador": {
+  "original": [
+   291,
+   291
+  ],
+  "archivos": {
+   "128": "inframundo/iconos/icono_cazador_128.webp",
+   "192": "inframundo/iconos/icono_cazador_192.webp"
+  }
+ },
+ "inframundo/iconos/icono_espiritu": {
+  "original": [
+   290,
+   290
+  ],
+  "archivos": {
+   "128": "inframundo/iconos/icono_espiritu_128.webp",
+   "192": "inframundo/iconos/icono_espiritu_192.webp"
+  }
+ },
+ "inframundo/iconos/icono_guardian": {
+  "original": [
+   291,
+   291
+  ],
+  "archivos": {
+   "128": "inframundo/iconos/icono_guardian_128.webp",
+   "192": "inframundo/iconos/icono_guardian_192.webp"
+  }
+ },
+ "inframundo/iconos/icono_ilusion": {
+  "original": [
+   291,
+   291
+  ],
+  "archivos": {
+   "128": "inframundo/iconos/icono_ilusion_128.webp",
+   "192": "inframundo/iconos/icono_ilusion_192.webp"
+  }
+ },
+ "inframundo/iconos/icono_invocacion": {
+  "original": [
+   435,
+   435
+  ],
+  "archivos": {
+   "128": "inframundo/iconos/icono_invocacion_128.webp",
+   "192": "inframundo/iconos/icono_invocacion_192.webp"
+  }
+ },
+ "inframundo/iconos/icono_petrificacion": {
+  "original": [
+   435,
+   435
+  ],
+  "archivos": {
+   "128": "inframundo/iconos/icono_petrificacion_128.webp",
+   "192": "inframundo/iconos/icono_petrificacion_192.webp"
+  }
+ },
+ "inframundo/iconos/icono_resurreccion": {
+  "original": [
+   290,
+   290
+  ],
+  "archivos": {
+   "128": "inframundo/iconos/icono_resurreccion_128.webp",
+   "192": "inframundo/iconos/icono_resurreccion_192.webp"
+  }
+ },
+ "inframundo/iconos/icono_rey": {
+  "original": [
+   290,
+   290
+  ],
+  "archivos": {
+   "128": "inframundo/iconos/icono_rey_128.webp",
+   "192": "inframundo/iconos/icono_rey_192.webp"
+  }
+ },
+ "inframundo/iconos/icono_sacrificio": {
+  "original": [
+   435,
+   435
+  ],
+  "archivos": {
+   "128": "inframundo/iconos/icono_sacrificio_128.webp",
+   "192": "inframundo/iconos/icono_sacrificio_192.webp"
+  }
+ },
+ "inframundo/tablero/inframundo_casilla_clara": {
+  "original": [
+   1024,
+   1024
+  ],
+  "archivos": {
+   "nativo": "inframundo/tablero/inframundo_casilla_clara.webp"
+  }
+ },
+ "inframundo/tablero/inframundo_casilla_grieta": {
+  "original": [
+   1024,
+   1024
+  ],
+  "archivos": {
+   "nativo": "inframundo/tablero/inframundo_casilla_grieta.webp"
+  }
+ },
+ "inframundo/tablero/inframundo_casilla_oscura": {
+  "original": [
+   1024,
+   1024
+  ],
+  "archivos": {
+   "nativo": "inframundo/tablero/inframundo_casilla_oscura.webp"
+  }
+ },
+ "inframundo/tablero/inframundo_marco": {
+  "original": [
+   1024,
+   1024
+  ],
+  "archivos": {
+   "nativo": "inframundo/tablero/inframundo_marco.webp"
+  }
+ },
+ "inframundo/fondos/inframundo_fondo_horizontal": {
+  "original": [
+   1344,
+   756
+  ],
+  "archivos": {
+   "nativo": "inframundo/fondos/inframundo_fondo_horizontal.webp"
+  }
+ },
+ "inframundo/fondos/inframundo_fondo_vertical": {
+  "original": [
+   756,
+   1344
+  ],
+  "archivos": {
+   "nativo": "inframundo/fondos/inframundo_fondo_vertical.webp"
+  }
+ },
+ "inframundo/pantallas/inframundo_victoria": {
+  "original": [
+   756,
+   1344
+  ],
+  "archivos": {
+   "nativo": "inframundo/pantallas/inframundo_victoria.webp"
+  }
+ },
+ "inframundo/decoracion/roca_calavera": {
+  "original": [
+   337,
+   337
+  ],
+  "archivos": {
+   "128": "inframundo/decoracion/roca_calavera_128.webp",
+   "192": "inframundo/decoracion/roca_calavera_192.webp"
+  }
+ },
+ "inframundo/decoracion/roca_columna_disco": {
+  "original": [
+   329,
+   329
+  ],
+  "archivos": {
+   "128": "inframundo/decoracion/roca_columna_disco_128.webp",
+   "192": "inframundo/decoracion/roca_columna_disco_192.webp"
+  }
+ },
+ "inframundo/decoracion/roca_crater_lava": {
+  "original": [
+   336,
+   336
+  ],
+  "archivos": {
+   "128": "inframundo/decoracion/roca_crater_lava_128.webp",
+   "192": "inframundo/decoracion/roca_crater_lava_192.webp"
+  }
+ },
+ "inframundo/decoracion/roca_pinchos_a": {
+  "original": [
+   366,
+   366
+  ],
+  "archivos": {
+   "128": "inframundo/decoracion/roca_pinchos_a_128.webp",
+   "192": "inframundo/decoracion/roca_pinchos_a_192.webp"
+  }
+ },
+ "inframundo/decoracion/roca_pinchos_b": {
+  "original": [
+   368,
+   368
+  ],
+  "archivos": {
+   "128": "inframundo/decoracion/roca_pinchos_b_128.webp",
+   "192": "inframundo/decoracion/roca_pinchos_b_192.webp"
+  }
+ },
+ "inframundo/decoracion/roca_vetas_lava": {
+  "original": [
+   341,
+   341
+  ],
+  "archivos": {
+   "128": "inframundo/decoracion/roca_vetas_lava_128.webp",
+   "192": "inframundo/decoracion/roca_vetas_lava_192.webp"
+  }
+ },
+ "inframundo/fichas/inframundo_casilla_crater": {
+  "original": [
+   436,
+   436
+  ],
+  "archivos": {
+   "128": "inframundo/fichas/inframundo_casilla_crater_128.webp",
+   "192": "inframundo/fichas/inframundo_casilla_crater_192.webp"
+  }
+ },
+ "inframundo/fichas/inframundo_casilla_llamas": {
+  "original": [
+   436,
+   436
+  ],
+  "archivos": {
+   "128": "inframundo/fichas/inframundo_casilla_llamas_128.webp",
+   "192": "inframundo/fichas/inframundo_casilla_llamas_192.webp"
+  }
+ },
+ "inframundo/fichas/inframundo_ficha_esqueleto": {
+  "original": [
+   772,
+   772
+  ],
+  "archivos": {
+   "128": "inframundo/fichas/inframundo_ficha_esqueleto_128.webp",
+   "192": "inframundo/fichas/inframundo_ficha_esqueleto_192.webp"
+  }
+ },
+ "inframundo/fichas/inframundo_ficha_luz": {
+  "original": [
+   434,
+   434
+  ],
+  "archivos": {
+   "128": "inframundo/fichas/inframundo_ficha_luz_128.webp",
+   "192": "inframundo/fichas/inframundo_ficha_luz_192.webp"
+  }
+ },
+ "inframundo/fichas/inframundo_ficha_petrificada": {
+  "original": [
+   435,
+   435
+  ],
+  "archivos": {
+   "128": "inframundo/fichas/inframundo_ficha_petrificada_128.webp",
+   "192": "inframundo/fichas/inframundo_ficha_petrificada_192.webp"
+  }
+ },
+ "inframundo/fichas/inframundo_ficha_sombra": {
+  "original": [
+   434,
+   434
+  ],
+  "archivos": {
+   "128": "inframundo/fichas/inframundo_ficha_sombra_128.webp",
+   "192": "inframundo/fichas/inframundo_ficha_sombra_192.webp"
+  }
+ },
+ "inframundo/fichas/inframundo_rey_luz": {
+  "original": [
+   437,
+   437
+  ],
+  "archivos": {
+   "128": "inframundo/fichas/inframundo_rey_luz_128.webp",
+   "192": "inframundo/fichas/inframundo_rey_luz_192.webp"
+  }
+ },
+ "inframundo/fichas/inframundo_rey_sombra": {
+  "original": [
+   437,
+   437
+  ],
+  "archivos": {
+   "128": "inframundo/fichas/inframundo_rey_sombra_128.webp",
+   "192": "inframundo/fichas/inframundo_rey_sombra_192.webp"
+  }
+ },
+ "comun/pantallas/derrota_tablas": {
+  "original": [
+   756,
+   1344
+  ],
+  "archivos": {
+   "nativo": "comun/pantallas/derrota_tablas.webp"
+  }
+ },
+ "comun/pantallas/transicion_al_inframundo": {
+  "original": [
+   756,
+   1344
+  ],
+  "archivos": {
+   "nativo": "comun/pantallas/transicion_al_inframundo.webp"
+  }
+ },
+ "comun/efectos/efecto_espiritu": {
+  "original": [
+   488,
+   488
+  ],
+  "archivos": {
+   "256": "comun/efectos/efecto_espiritu_256.webp",
+   "384": "comun/efectos/efecto_espiritu_384.webp"
+  }
+ },
+ "comun/efectos/efecto_guardian_circulo": {
+  "original": [
+   501,
+   501
+  ],
+  "archivos": {
+   "256": "comun/efectos/efecto_guardian_circulo_256.webp",
+   "384": "comun/efectos/efecto_guardian_circulo_384.webp"
+  }
+ },
+ "comun/efectos/efecto_guardian_escudo": {
+  "original": [
+   994,
+   994
+  ],
+  "archivos": {
+   "256": "comun/efectos/efecto_guardian_escudo_256.webp",
+   "384": "comun/efectos/efecto_guardian_escudo_384.webp"
+  }
+ },
+ "comun/efectos/efecto_ilusion": {
+  "original": [
+   498,
+   498
+  ],
+  "archivos": {
+   "256": "comun/efectos/efecto_ilusion_256.webp",
+   "384": "comun/efectos/efecto_ilusion_384.webp"
+  }
+ },
+ "comun/efectos/efecto_paralisis": {
+  "original": [
+   487,
+   487
+  ],
+  "archivos": {
+   "256": "comun/efectos/efecto_paralisis_256.webp",
+   "384": "comun/efectos/efecto_paralisis_384.webp"
+  }
+ },
+ "reino/tablero/reino_tablero_completo": {
+  "original": [
+   1024,
+   1024
+  ],
+  "archivos": {
+   "nativo": "reino/tablero/reino_tablero_completo.webp"
+  }
+ },
+ "inframundo/tablero/inframundo_tablero_completo": {
+  "original": [
+   1024,
+   1024
+  ],
+  "archivos": {
+   "nativo": "inframundo/tablero/inframundo_tablero_completo.webp"
+  }
+ }
+}

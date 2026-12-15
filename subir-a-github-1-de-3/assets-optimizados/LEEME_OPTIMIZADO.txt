@@ -1,0 +1,34 @@
+DAMA HEARTHONE - PAQUETE OPTIMIZADO PARA EL JUEGO
+
+Es la version que debe usar el proyecto (sustituye a los PNG/JPG originales para el juego). Todo esta en WebP.
+
+CONTENIDO
+  optimizado/    recursos en WebP con las mismas rutas que el paquete original.
+  manifest.json  lista de cada recurso con su tamano original y los archivos disponibles.
+  slices.json    datos de 9-slice medidos (insets, grosor en pantalla, CSS, Godot y Unity).
+  particulas/    15 sprites PNG de particulas y efectos simples (ver abajo).
+
+TAMANOS (sufijo del archivo)
+  Fichas, reyes, iconos, piezas especiales, rocas, avatares:  _128 (pantalla normal) y _192 (alta densidad)
+  Contadores: _32 / _64 (pequeno), _48 / _96 (hito)
+  Botones redondos: _96 / _144      Retratos: _160 / _240
+  Emblemas y efectos: _256 / _384
+  Paneles, botones anchos, barras, cintas, marcos, fondos, pantallas y texturas: tamano nativo (sin sufijo)
+  Regla: usar el tamano mayor si devicePixelRatio >= 1.5; el menor en el resto.
+
+PIEZAS NUEVAS RESPECTO AL PAQUETE ORIGINAL
+  reino/ui/reino_barra_habilidades   barra sola, sin cinta
+  reino/ui/reino_cinta_aviso         cinta separada de la barra
+
+PARTICULAS (blanco o color; se pueden tenir con el color de la habilidad)
+  p_luciernaga, p_mota_dorada       Reino: luciernagas y motas doradas
+  p_petalo_blanco, p_petalo_dorado  Reino: petalos que caen
+  p_brasa, p_ceniza                 Inframundo: brasas que suben y ceniza que cae
+  p_humo, p_humo_violeta            humo (Ilusion, transicion, Petrificacion)
+  p_chispa, p_destello              chispas y destellos (contador, coronacion, victoria)
+  p_halo_blanco                     resplandor generico tintable (seleccion, avisos)
+  p_anillo_blanco                   onda expansiva tintable (Regresion, coronacion)
+  p_pilar_luz                       pilar de luz (Resurreccion)
+  p_rayo                            rayo (Paralisis)
+  p_espiritu_verde                  destello verde del Espiritu
+  Usar con mezcla aditiva las luminosas (luciernaga, mota, brasa, chispa, destello, halo, anillo, pilar, rayo, espiritu) y mezcla normal el humo, los petalos y la ceniza.
